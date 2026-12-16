@@ -11,12 +11,12 @@
 
 - Project Vite + React, με Tailwind και τα χρώματα του μαθήματος (`cf-dark-red`, `cf-gray`, `cf-dark-gray`)
   στο `src/index.css` και το plugin στο `vite.config.js`.
-- `src/ex3.js`: οι ασκήσεις 3.1–3.7. const/let, arrow functions, template strings,
+- `src/ch1/ex.js`: οι ασκήσεις 3.1–3.7. const/let, arrow functions, template strings,
   destructuring, spread, `map` / `filter` / `find`, και αναφορά έναντι αντιγράφου.
   Τρέχει με:
 
   ```
-  node src/ex3.js
+  node src/ch1/ex.js
   ```
 
 ## Πώς τρέχει
